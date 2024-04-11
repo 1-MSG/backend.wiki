@@ -8,6 +8,7 @@
 ### 02 사용자 메뉴얼
 
 ### 03 트러블 슈팅
+[Filter 내부 ExceptionHandling 호출 불가 문제](https://github.com/1-MSG/backend/wiki/Filter-%EB%82%B4%EB%B6%80-Exception-Handling-%ED%98%B8%EC%B6%9C-%EB%B6%88%EA%B0%80-%EB%AC%B8%EC%A0%9C)
 
 ### 04 Contributor
 <br>

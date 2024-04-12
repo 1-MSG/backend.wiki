@@ -1,10 +1,9 @@
-<h1><a href="https://github.com/1-MSG/backend/wiki">Home</a></h1>
-<h1>01. 소개</h1>
-<h1>02. 사용자 메뉴얼</h1>
-
+# <a href="https://github.com/1-MSG/backend/wiki">Home</a>
+# 01. 소개
+# 02. 사용자 메뉴얼
+# 03. 트러블 슈팅
 <details>
-<summary><h1>03. 트러블 슈팅</h1>
-</summary>
+<summary>트러블 슈팅</summary>
 <ul>
 <li><a href="#filter-exception">Filter 내부 ExceptionHandling 호출 불가 문제</a>
 <li><a href="#postman-login">포스트맨 로그인 상황에서의 테스트 편의성 개선</a>
@@ -17,5 +16,64 @@
 <li><a href="#jmeter-token">Jmeter 토큰 관련 테스트 문제</a>
 </ul>
 </details>
-<h1>04. Contributor</h1>
+
+# 📑 04. 주간 회고
+
+<details>
+<summary>📝 1주차 회고</summary>
+<div markdown="1">
+<ul>
+<li><a href = "https://insidious-case-eb8.notion.site/318120e89f0c4e71a6125d5409b01a6f">
+2/27 회고
+</a>
+<li><a href = "https://insidious-case-eb8.notion.site/e40586587bfb4ae88f8b1ca5a64fe608?pvs=74">
+2/28 회고</a>
+<li><a href = "https://insidious-case-eb8.notion.site/2245385ba51345c899bca397eaa42d64
+">
+2/29 회고</a></li>
+</div>
+</details>
+
+<details>
+<summary>📝 2주차 회고</summary>
+<div markdown="1">
+
+
+</div>
+</details>
+
+<details>
+<summary>📝 3주차 회고</summary>
+<div markdown="1">
+
+
+</div>
+</details>
+
+<details>
+<summary>📝 4주차 회고</summary>
+<div markdown="1">
+
+
+</div>
+</details>
+
+<details>
+<summary>📝 5주차 회고</summary>
+<div markdown="1">
+
+
+</div>
+</details>
+
+<details>
+<summary>📝 6주차 회고</summary>
+<div markdown="1">
+
+- 
+
+</div>
+</details>
+
+<h1>05. Contributor</h1>
 

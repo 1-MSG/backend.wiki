@@ -17,5 +17,5 @@
 <li><a href="#jmeter-token">Jmeter 토큰 관련 테스트 문제</a>
 </ul>
 </details>
-<h1><a href="#contributors">04. Contributor</a></h1>
+<h1>04. Contributor</h1>
 

@@ -32,7 +32,7 @@
 
 |     Role     |                                                        Github                                                         |        Contact        |
 | :--------: | :-------------------------------------------------------------------------------------------------------------------: | :-------------------: |
-| BackEnd | [<img src="https://avatars.githubusercontent.com/u/160799011?v=4" width="19" />](https://github.com/KangBaekGwa) [@KangBaekGwa](https://github.com/KangBaekGwa) |   @gmail.com   |
+| BackEnd | [<img src="https://avatars.githubusercontent.com/u/160799011?v=4" width="19" />](https://github.com/KangBaekGwa) [@KangBaekGwa](https://github.com/KangBaekGwa) |   ksu9801@gmail.com   |
 | BackEnd | [<img src="https://avatars.githubusercontent.com/u/53307093?v=4" width="19" />](https://github.com/howudong) [@howudong](https://github.com/howudong)|   @gmail.com   |
 | BackEnd | [<img src="https://avatars.githubusercontent.com/u/122415843?v=4" width="19" />](https://github.com/I-HYEON) [@I-HYEON](https://github.com/I-HYEON)|   @gmail.com   |
 |  BackEnd |  [<img src="https://avatars.githubusercontent.com/u/81681883?v=4" width="19" />](https://github.com/khanturtle)  [@khanturtle](https://github.com/khanturtle) | chojunho9803@gmail.com |

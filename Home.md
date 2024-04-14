@@ -27,14 +27,5 @@
 
 - [Jmeter 토큰 관련 테스트 문제](https://github.com/1-MSG/backend/wiki/Jmeter-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A0%A8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%A0%9C)
 ***
-## 04 Contributor
-<br>
 
-|     Role     |                                                        Github                                                         |        Contact        |
-| :--------: | :-------------------------------------------------------------------------------------------------------------------: | :-------------------: |
-| BackEnd | [<img src="https://avatars.githubusercontent.com/u/160799011?v=4" width="19" />](https://github.com/KangBaekGwa) [@KangBaekGwa](https://github.com/KangBaekGwa) |   ksu9801@gmail.com   |
-| BackEnd | [<img src="https://avatars.githubusercontent.com/u/53307093?v=4" width="19" />](https://github.com/howudong) [@howudong](https://github.com/howudong)|   @gmail.com   |
-| BackEnd | [<img src="https://avatars.githubusercontent.com/u/122415843?v=4" width="19" />](https://github.com/I-HYEON) [@I-HYEON](https://github.com/I-HYEON)|   @gmail.com   |
-|  BackEnd |  [<img src="https://avatars.githubusercontent.com/u/81681883?v=4" width="19" />](https://github.com/khanturtle)  [@khanturtle](https://github.com/khanturtle) | chojunho9803@gmail.com |
-| FrontEnd | [<img src="https://avatars.githubusercontent.com/u/87313979?v=4" width="19" />](https://github.com/YOON-CC) [@YOON-CC](https://github.com/YOON-CC)|  @gmail.com  |
-|  FrontEnd |  [<img src="https://avatars.githubusercontent.com/u/67429918?v=4" width="19" />](https://github.com/yunii23) [@yunii23](https://github.com/yunii23) |   @gmail.com   |
+

@@ -48,7 +48,7 @@ feat: 회원가입 기능 구현#4
 <li>적극적인 코드 리뷰로, 모두의 성장을 도모한다.</li>
 </ul> 
 
-[세부 사항](https://github.com/1-MSG/backend/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%7C-%EC%84%B8%EB%B6%80-%EC%82%AC%ED%95%AD)
+[컨벤션 세부 사항](https://github.com/1-MSG/backend/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%7C-%EC%84%B8%EB%B6%80-%EC%82%AC%ED%95%AD)
 
 ***
 ## 02 트러블 슈팅

@@ -1,7 +1,6 @@
 # <a href="https://github.com/1-MSG/backend/wiki">Home</a>
-# 01. 소개
-# 02. 사용자 메뉴얼
-# 03. 트러블 슈팅
+# 01. 컨벤션
+# 02. 트러블 슈팅
 <details>
 <summary>트러블 슈팅</summary>
 <ul>
@@ -17,7 +16,7 @@
 </ul>
 </details>
 
-# 📑 04. 주간 회고
+# 📑 03. 주간 회고
 
 <details>
 <summary>📝 1주차 회고</summary>
@@ -109,5 +108,4 @@
 </div>
 </details>
 
-<h1>05. Contributor</h1>
 

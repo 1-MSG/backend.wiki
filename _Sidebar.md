@@ -1,5 +1,8 @@
 # <a href="https://github.com/1-MSG/backend/wiki">Home</a>
 # 01. 컨벤션
+<ul>
+<li><a href="https://github.com/1-MSG/backend/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%7C-%EC%84%B8%EB%B6%80-%EC%82%AC%ED%95%AD">컨벤션 세부 사항</a></li></ul>
+
 # 02. 트러블 슈팅
 <details>
 <summary>트러블 슈팅</summary>

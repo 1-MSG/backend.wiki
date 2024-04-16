@@ -28,7 +28,7 @@
 
 공식문서에 6.2* 버전으로 업데이트 되며 추가된 내용이 있었다.
 
-![](https://prod-files-secure.s3.us-west-2.amazonaws.com/495b0510-50aa-41fc-bf5b-523c9bc74476/872cfdc4-5d0b-4803-b86a-343564193663/Untitled.png)
+![](https://file.notion.so/f/f/495b0510-50aa-41fc-bf5b-523c9bc74476/872cfdc4-5d0b-4803-b86a-343564193663/Untitled.png?id=eea53454-c8d4-43bb-8b6b-0347c21ab016&table=block&spaceId=495b0510-50aa-41fc-bf5b-523c9bc74476&expirationTimestamp=1713319200000&signature=KxuORR6CjMJk-m9iFddcu6Nna6LNu_SxXXa1Gc549Ug&downloadName=Untitled.png)
 
 해당 내용은, 6.2 버젼부터, *`CorsConfigurationSource` 이 Bean에 등록되어 있으면, 자동으로 cors 설정은 enable 시킨다는 내용이다.*
 

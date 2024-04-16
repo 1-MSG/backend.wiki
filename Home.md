@@ -70,6 +70,8 @@ feat: 회원가입 기능 구현#4
 - [Swagger CORS](https://github.com/1-MSG/backend/wiki/Swagger-CORS)
 
 - [Jmeter 토큰 관련 테스트 문제](https://github.com/1-MSG/backend/wiki/Jmeter-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A0%A8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%A0%9C)
+
+- [Spring Security CORS 오류](https://github.com/1-MSG/backend/wiki/Spring-Security-CORS-%EC%98%A4%EB%A5%98)
 ***
 ## 03 스크럼 및 회고
 <details>
